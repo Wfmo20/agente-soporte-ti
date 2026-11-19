@@ -1,0 +1,1362 @@
+{
+ "modelo": "gemini-embedding-001",
+ "dimensiones": 768,
+ "huella": "2edcf071d0f9583b",
+ "fragmentos": [
+  {
+   "id": "windows:A1.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.1 — El equipo no enciende o se queda en pantalla negra"
+  },
+  {
+   "id": "windows:A1.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.2 — El equipo arranca muy lento"
+  },
+  {
+   "id": "windows:A1.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.3 — Windows se queda en la pantalla de \"Preparando Windows\" o bucle de reinicio"
+  },
+  {
+   "id": "windows:A1.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.4 — Cómo iniciar en modo seguro"
+  },
+  {
+   "id": "windows:A1.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.5 — Reparación de inicio cuando Windows no arranca"
+  },
+  {
+   "id": "windows:A1.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.6 — No recuerdo mi contraseña de Windows"
+  },
+  {
+   "id": "windows:A1.7",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.7 — El PIN o la huella dejo de funcionar"
+  },
+  {
+   "id": "windows:A1.8",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.8 — \"Tu cuenta ha expirado\" o \"La cuenta está bloqueada\""
+  },
+  {
+   "id": "windows:A1.9",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.9 — Pantalla azul (BSOD) al arrancar o usar el equipo"
+  },
+  {
+   "id": "windows:A1.10",
+   "fuente": "manuales/windows.md",
+   "titulo": "A1.10 — El portátil no carga la batería o se apaga al quitar el cargador"
+  },
+  {
+   "id": "windows:A2.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A2.1 — El equipo va lento y el disco está al 100 %"
+  },
+  {
+   "id": "windows:A2.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A2.2 — La memoria (RAM) está al 90-100 %"
+  },
+  {
+   "id": "windows:A2.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A2.3 — El equipo se congela o va a tirones"
+  },
+  {
+   "id": "windows:A2.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A2.4 — El ventilador está siempre a tope / el equipo hace mucho ruido"
+  },
+  {
+   "id": "windows:A2.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A2.5 — Las aplicaciones tardan en abrir después de un tiempo de uso"
+  },
+  {
+   "id": "windows:A3.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A3.1 — No tengo conexión a Internet"
+  },
+  {
+   "id": "windows:A3.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A3.2 — El Wi-Fi no aparece o no conecta"
+  },
+  {
+   "id": "windows:A3.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A3.3 — Se conecta al Wi-Fi pero no carga páginas"
+  },
+  {
+   "id": "windows:A3.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A3.4 — El internet va lento"
+  },
+  {
+   "id": "windows:A3.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A3.5 — No puedo ver otros equipos o carpetas compartidas en la red"
+  },
+  {
+   "id": "windows:A3.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "A3.6 — No puedo conectarme a una VPN"
+  },
+  {
+   "id": "windows:A3.7",
+   "fuente": "manuales/windows.md",
+   "titulo": "A3.7 — El navegador dice \"Tu conexión no es privada\" o hay errores de certificado"
+  },
+  {
+   "id": "windows:A3.8",
+   "fuente": "manuales/windows.md",
+   "titulo": "A3.8 — Los puertos USB / el adaptador de red externo no funcionan"
+  },
+  {
+   "id": "windows:A4.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A4.1 — Windows Update falla con error"
+  },
+  {
+   "id": "windows:A4.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A4.2 — Windows Update sigue comprobando o tarda eternamente"
+  },
+  {
+   "id": "windows:A4.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A4.3 — Una actualización dañó el equipo"
+  },
+  {
+   "id": "windows:A4.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A4.4 — Quiero posponer o controlar las actualizaciones"
+  },
+  {
+   "id": "windows:A4.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A4.5 — Aparece \"Este dispositivo no cumple los requisitos de Windows 11\""
+  },
+  {
+   "id": "windows:A5.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A5.1 — He borrado un archivo por error, ¿lo recupero?"
+  },
+  {
+   "id": "windows:A5.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A5.2 — El Explorador de archivos se congela o no responde"
+  },
+  {
+   "id": "windows:A5.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A5.3 — No puedo crear, renombrar o mover archivos (acceso denegado)"
+  },
+  {
+   "id": "windows:A5.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A5.4 — Los archivos se abren con el programa equivocado"
+  },
+  {
+   "id": "windows:A5.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A5.5 — No veo las extensiones de archivo ni archivos ocultos"
+  },
+  {
+   "id": "windows:A5.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "A5.6 — Un archivo ocupa mucho espacio o \"no cabe en el destino\""
+  },
+  {
+   "id": "windows:A6.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A6.1 — La impresora no imprime"
+  },
+  {
+   "id": "windows:A6.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A6.2 — Aparece \"Spooler de impresión ha dejado de funcionar\""
+  },
+  {
+   "id": "windows:A6.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A6.3 — El escáner no encuentra el equipo o \"Comprobando si está conectado\""
+  },
+  {
+   "id": "windows:A6.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A6.4 — Los colores de impresión salen mal o en blanco y negro"
+  },
+  {
+   "id": "windows:A7.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A7.1 — No hay sonido"
+  },
+  {
+   "id": "windows:A7.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A7.2 — Microfono no funciona en videollamadas"
+  },
+  {
+   "id": "windows:A7.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A7.3 — La resolución de pantalla es incorrecta o borrosa"
+  },
+  {
+   "id": "windows:A7.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A7.4 — El Bluetooth no conecta o desapareció"
+  },
+  {
+   "id": "windows:A7.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A7.5 — Las notificaciones no aparecen o molestan"
+  },
+  {
+   "id": "windows:A8.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A8.1 — Un programa no responde"
+  },
+  {
+   "id": "windows:A8.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A8.2 — Un programa no instala o da error"
+  },
+  {
+   "id": "windows:A8.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A8.3 — Cómo desinstalar un programa que no aparece en \"Agregar o quitar\""
+  },
+  {
+   "id": "windows:A8.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A8.4 — \"Esta aplicación no se instaló\" o errores de Microsoft Store"
+  },
+  {
+   "id": "windows:A8.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A8.5 — Las aplicaciones de Windows (Menú Inicio, Configuración, Calculadora) no abren"
+  },
+  {
+   "id": "windows:A8.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "A8.6 — Un programa consume mucha CPU o RAM sin motivo"
+  },
+  {
+   "id": "windows:A9.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A9.1 — Cómo crear una cuenta de usuario nueva"
+  },
+  {
+   "id": "windows:A9.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A9.2 — Cómo cambiar el nombre de usuario visible o el nombre de la cuenta"
+  },
+  {
+   "id": "windows:A9.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A9.3 — Cómo activar la cuenta de administrador oculta de Windows"
+  },
+  {
+   "id": "windows:A9.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A9.4 — Cómo quitar la contraseña de Windows (iniciar sesión sin contraseña)"
+  },
+  {
+   "id": "windows:A9.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A9.5 — Se cambió mi fondo de escritorio, aparecen programas extra o veo publicidad"
+  },
+  {
+   "id": "windows:A9.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "A9.6 — El perfil de usuario está dañado"
+  },
+  {
+   "id": "windows:A10.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A10.1 — El disco C: está lleno"
+  },
+  {
+   "id": "windows:A10.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A10.2 — Windows me dice \"Disco casi lleno\" sin motivo"
+  },
+  {
+   "id": "windows:A10.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A10.3 — Cómo comprobar la salud del disco"
+  },
+  {
+   "id": "windows:A10.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A10.4 — Cómo liberar espacio sin borrar mis archivos"
+  },
+  {
+   "id": "windows:A11.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A11.1 — ¿Cómo hago una copia de seguridad de mis archivos?"
+  },
+  {
+   "id": "windows:A11.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A11.2 — Cómo restauro mi equipo desde una copia de seguridad"
+  },
+  {
+   "id": "windows:A11.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A11.3 — Cómo protejo mis archivos si pierdo el equipo (nube)"
+  },
+  {
+   "id": "windows:A11.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A11.4 — ¿Cómo recupero un equipo que no arranca con mis datos?"
+  },
+  {
+   "id": "windows:A12.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A12.1 — Creo que tengo virus o malware"
+  },
+  {
+   "id": "windows:A12.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A12.2 — Cómo elegir y mantener una contraseña segura"
+  },
+  {
+   "id": "windows:A12.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A12.3 — ¿Qué es el Control de Cuentas de Usuario (UAC) y cómo funciona?"
+  },
+  {
+   "id": "windows:A12.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A12.4 — El firewall de Windows bloquea un programa"
+  },
+  {
+   "id": "windows:A12.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "A12.5 — ¿Qué hago si me suplantan o recibo phishing?"
+  },
+  {
+   "id": "windows:A12.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "A12.6 — Mi equipo es corporativo: qué restricciones son normales"
+  },
+  {
+   "id": "windows:A13.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A13.1 — El navegador va lento o se abre solo pestañas"
+  },
+  {
+   "id": "windows:A13.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A13.2 — No puedo descargar archivos o se bloquean"
+  },
+  {
+   "id": "windows:A13.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A13.3 — Outlook no recibe correo o \"no responde\""
+  },
+  {
+   "id": "windows:A13.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A13.4 — Un sitio web no se ve bien o no funciona"
+  },
+  {
+   "id": "windows:A14.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A14.1 — El teclado o el ratón no responden"
+  },
+  {
+   "id": "windows:A14.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A14.2 — El segundo monitor no se detecta o se apaga"
+  },
+  {
+   "id": "windows:A14.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A14.3 — Los auriculares/altavoces USB o jack no funcionan"
+  },
+  {
+   "id": "windows:A14.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A14.4 — El equipo reconecta o desconecta USB constantemente"
+  },
+  {
+   "id": "windows:A15.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A15.1 — ¿Cómo obtengo la información de mi equipo para soporte?"
+  },
+  {
+   "id": "windows:A15.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A15.2 — ¿Cómo creo un USB de instalación/reparación de Windows?"
+  },
+  {
+   "id": "windows:A15.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A15.3 — ¿Qué es y cómo hago una captura de pantalla?"
+  },
+  {
+   "id": "windows:A15.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "A15.4 — ¿Cómo sé qué cambió recientemente en mi equipo?"
+  },
+  {
+   "id": "windows:A16.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "A16.1 — Rutina mensual de mantenimiento (checklist)"
+  },
+  {
+   "id": "windows:A16.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "A16.2 — Cómo evito que Windows se llene de basura"
+  },
+  {
+   "id": "windows:A16.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "A16.3 — Buenas prácticas de seguridad para usuarios básicos"
+  },
+  {
+   "id": "windows:B1.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B1.1 — Cómo diagnostico problemas de red de forma sistemática"
+  },
+  {
+   "id": "windows:B1.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B1.2 — Reinicio completo de la pila de red de Windows"
+  },
+  {
+   "id": "windows:B1.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B1.3 — El adaptador de red aparece con icono de advertencia o desaparece"
+  },
+  {
+   "id": "windows:B1.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B1.4 — Configurar IP estática, DNS y sufijo de dominio"
+  },
+  {
+   "id": "windows:B1.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "B1.5 — Firewall de Windows avanzado: crear una regla"
+  },
+  {
+   "id": "windows:B1.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "B1.6 — La Wi-Fi se desconecta o tiene mala señal"
+  },
+  {
+   "id": "windows:B1.7",
+   "fuente": "manuales/windows.md",
+   "titulo": "B1.7 — Compartir Internet desde Windows (conexión compartida)"
+  },
+  {
+   "id": "windows:B1.8",
+   "fuente": "manuales/windows.md",
+   "titulo": "B1.8 — Pruebas de diagnóstico con `Test-NetConnection` y `netsh`"
+  },
+  {
+   "id": "windows:B2.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B2.1 — Cómo funciona el SCM y cómo diagnosticar un servicio que no arranca"
+  },
+  {
+   "id": "windows:B2.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B2.2 — Servicios que debes saber gestionar"
+  },
+  {
+   "id": "windows:B2.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B2.3 — Un servicio se reinicia solo o entra en bucle de fallo"
+  },
+  {
+   "id": "windows:B2.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B2.4 — Cómo deshabilitar servicios con seguridad (qué no tocar)"
+  },
+  {
+   "id": "windows:B3.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B3.1 — Cómo identificar el cuello de botella real"
+  },
+  {
+   "id": "windows:B3.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B3.2 — Programa con fuga de memoria (crece sin parar)"
+  },
+  {
+   "id": "windows:B3.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B3.3 — Administrador de tareas no responde o no muestra procesos"
+  },
+  {
+   "id": "windows:B3.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B3.4 — Optimización de rendimiento en SSD (ajustes recomendados)"
+  },
+  {
+   "id": "windows:B3.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "B3.5 — Configurar y monitorear el pagefile"
+  },
+  {
+   "id": "windows:B4.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B4.1 — Diagnóstico avanzado de Windows Update"
+  },
+  {
+   "id": "windows:B4.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B4.2 — Cómo aplicar un paquete KB manualmente"
+  },
+  {
+   "id": "windows:B4.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B4.3 — Pausar, aplazar y aprobar actualizaciones en un equipo"
+  },
+  {
+   "id": "windows:B4.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B4.4 — Windows Update muestra errores de \"requisitos de actualización\""
+  },
+  {
+   "id": "windows:B4.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "B4.5 — Purgar el almacén de componentes de forma segura"
+  },
+  {
+   "id": "windows:B5.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B5.1 — Diagnosticar \"Acceso denegado\" en archivos y carpetas"
+  },
+  {
+   "id": "windows:B5.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B5.2 — Cómo funciona UAC y las cuentas de administrador (nivel técnico)"
+  },
+  {
+   "id": "windows:B5.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B5.3 — Cambiar el dueño (propietario) de archivos masivamente"
+  },
+  {
+   "id": "windows:B5.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B5.4 — Cuentas Microsoft vs locales vs de dominio"
+  },
+  {
+   "id": "windows:B6.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B6.1 — Programa que falla solo al iniciar Windows (crash en autostart)"
+  },
+  {
+   "id": "windows:B6.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B6.2 — Aplicaciones UWP/Store que no se inician (error 0x80070005, 0x8007007E, 0x803F7000)"
+  },
+  {
+   "id": "windows:B6.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B6.3 — Ejecutar un programa en modo de compatibilidad"
+  },
+  {
+   "id": "windows:B6.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B6.4 — Cómo aislar un problema de aplicación (método)"
+  },
+  {
+   "id": "windows:B7.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B7.1 — Administración de discos: crear, extender, reducir particiones"
+  },
+  {
+   "id": "windows:B7.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B7.2 — Disco aparece como \"Sin inicializar\" o \"Desconocido/no inicializado\""
+  },
+  {
+   "id": "windows:B7.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B7.3 — CHKDSK: cuándo sí y cuándo no"
+  },
+  {
+   "id": "windows:B8.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B8.1 — Cómo crear y restaurar una copia con WBAdmin (imagen completa)"
+  },
+  {
+   "id": "windows:B8.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B8.2 — BitLocker: activar, desactivar y recuperar"
+  },
+  {
+   "id": "windows:B8.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B8.3 — BitLocker y suspender antes de actualizar firmware"
+  },
+  {
+   "id": "windows:B8.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B8.4 — Copia de seguridad de certificados, llaves y datos importantes"
+  },
+  {
+   "id": "windows:B9.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B9.1 — Flujo completo de reparación de archivos del sistema"
+  },
+  {
+   "id": "windows:B9.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B9.2 — Reparación de la pila de Winsock y de componentes de red"
+  },
+  {
+   "id": "windows:B9.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B9.3 — Restauración del sistema falla o no hay puntos"
+  },
+  {
+   "id": "windows:B9.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B9.4 — Restablecer Windows manteniendo datos vs instalación limpia"
+  },
+  {
+   "id": "windows:B10.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B10.1 — Diagnóstico de códigos de error del Administrador de dispositivos"
+  },
+  {
+   "id": "windows:B10.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B10.2 — Cómo instalar un controlador correcto"
+  },
+  {
+   "id": "windows:B10.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B10.3 — Filtrar `UpperFilters`/`LowerFilters` rotos (códigos 19/31/39)"
+  },
+  {
+   "id": "windows:B10.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B10.4 — Cómo hacer rollback de un controlador"
+  },
+  {
+   "id": "windows:B10.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "B10.5 — Controladores firmados y Modo de prueba (Test Signing)"
+  },
+  {
+   "id": "windows:B11.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B11.1 — El sonido se corta o tiene chasquidos (DPC latency / drivers)"
+  },
+  {
+   "id": "windows:B11.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B11.2 — Reproducción de vídeo congelada o artefactos (GPU)"
+  },
+  {
+   "id": "windows:B11.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B11.3 — Multimonitor con escalado diferente (texto borroso en un monitor)"
+  },
+  {
+   "id": "windows:B12.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B12.1 — Diagnóstico del spooler de impresión"
+  },
+  {
+   "id": "windows:B12.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B12.2 — Impresión de red con IP compartida o impresora TCP/IP"
+  },
+  {
+   "id": "windows:B13.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B13.1 — Conexión a dominio: \"No se puede unir al dominio\" o error de credenciales"
+  },
+  {
+   "id": "windows:B13.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B13.2 — \"El recurso de red no está disponible\" / error de autenticación a recursos de dominio"
+  },
+  {
+   "id": "windows:B13.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B13.3 — Unirse a Azure AD / Entra ID (cuenta de trabajo o escuela)"
+  },
+  {
+   "id": "windows:B13.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B13.4 — VPN corporativa con errores específicos"
+  },
+  {
+   "id": "windows:B13.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "B13.5 — Proxy corporativo y PAC"
+  },
+  {
+   "id": "windows:B14.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B14.1 — Cómo trabajar con el registro de forma segura"
+  },
+  {
+   "id": "windows:B14.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B14.2 — Claves y valores útiles para soporte"
+  },
+  {
+   "id": "windows:B14.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B14.3 — Limpiar entradas de registro huérfanas (programas desinstalados)"
+  },
+  {
+   "id": "windows:B15.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B15.1 — Comandos de soporte esenciales"
+  },
+  {
+   "id": "windows:B15.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B15.2 — Ejecución remota y ejecución elevada"
+  },
+  {
+   "id": "windows:B15.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B15.3 — Reportes automatizados para soporte"
+  },
+  {
+   "id": "windows:B15.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B15.4 — Script de diagnóstico rápido \"soporte_base.ps1\""
+  },
+  {
+   "id": "windows:B16.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "B16.1 — Crear y usar puntos de restauración"
+  },
+  {
+   "id": "windows:B16.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "B16.2 — Errores frecuentes de restauración y solución"
+  },
+  {
+   "id": "windows:B16.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "B16.3 — Recuperación de archivos borrados definitivamente"
+  },
+  {
+   "id": "windows:B16.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "B16.4 — Plan de recuperación ante desastres (checklist)"
+  },
+  {
+   "id": "windows:C1.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C1.1 — Configurar el volcado de memoria y localizar los dumps"
+  },
+  {
+   "id": "windows:C1.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C1.2 — Análisis con WinDbg (símbolos)"
+  },
+  {
+   "id": "windows:C1.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C1.3 — Códigos de detención más comunes y su causa raíz"
+  },
+  {
+   "id": "windows:C1.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C1.4 — Detener el reinicio automático para capturar la pantalla"
+  },
+  {
+   "id": "windows:C1.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "C1.5 — Verifier (Control de firmas de controladores) para cazar drivers culpables"
+  },
+  {
+   "id": "windows:C1.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "C1.6 — Flujo de triage de BSOD en producción"
+  },
+  {
+   "id": "windows:C2.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C2.1 — Modelo de permisos NTFS y orden de evaluación"
+  },
+  {
+   "id": "windows:C2.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C2.2 — Tomar propiedad de carpetas de sistema / TrustedInstaller"
+  },
+  {
+   "id": "windows:C2.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C2.3 — Permisos efectivos y diagnóstico de \"trabajó ayer\""
+  },
+  {
+   "id": "windows:C2.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C2.4 — Auditoría de quién borró/modificó un archivo"
+  },
+  {
+   "id": "windows:C3.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C3.1 — Políticas de grupo: aplicar, forzar y depurar"
+  },
+  {
+   "id": "windows:C3.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C3.2 — Registro de políticas administrativas comunes (páginas de ADMX)"
+  },
+  {
+   "id": "windows:C3.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C3.3 — Auditoría y edición segura del registro a escala"
+  },
+  {
+   "id": "windows:C4.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C4.1 — DISM: operaciones clave del almacén de componentes"
+  },
+  {
+   "id": "windows:C4.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C4.2 — Montar y editar una imagen WIM/ESD"
+  },
+  {
+   "id": "windows:C4.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C4.3 — Aplicar una imagen con DISM (deploy manual)"
+  },
+  {
+   "id": "windows:C4.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C4.4 — Servicing stack y actualizaciones acumulativas encadenadas"
+  },
+  {
+   "id": "windows:C4.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "C4.5 — Servicio de preparación de Windows (Sysprep)"
+  },
+  {
+   "id": "windows:C4.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "C4.6 — Administración de características de Windows (Features on Demand)"
+  },
+  {
+   "id": "windows:C5.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C5.1 — Contadores de rendimiento críticos"
+  },
+  {
+   "id": "windows:C5.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C5.2 — Captura con Windows Performance Recorder (WPR) y análisis con WPA"
+  },
+  {
+   "id": "windows:C5.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C5.3 — Diagnóstico de arranque lento con `bootvis`/WPR Boot"
+  },
+  {
+   "id": "windows:C5.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C5.4 — Detección de fugas de memoria y handle leaks"
+  },
+  {
+   "id": "windows:C5.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "C5.5 — Diagnóstico de latencia y priorización de procesos"
+  },
+  {
+   "id": "windows:C5.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "C5.6 — Energía y throttling térmico"
+  },
+  {
+   "id": "windows:C6.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C6.1 — Diagnóstico DNS avanzado y limpieza de caché"
+  },
+  {
+   "id": "windows:C6.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C6.2 — Reset de la pila TCP/IP avanzado y registro"
+  },
+  {
+   "id": "windows:C6.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C6.3 — Captura de tráfico con pktmon y netsh trace"
+  },
+  {
+   "id": "windows:C6.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C6.4 — TCP/IP y adaptadores avanzados (offload, RSS, jumbo)"
+  },
+  {
+   "id": "windows:C6.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "C6.5 — Failover de red, SMB multichannel y diagnóstico de shares"
+  },
+  {
+   "id": "windows:C6.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "C6.6 — Wi-Fi corporativo: 802.1X, EAP y autenticación"
+  },
+  {
+   "id": "windows:C7.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C7.1 — Análisis de dependencias y orden de arranque"
+  },
+  {
+   "id": "windows:C7.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C7.2 — Servicio que falla por cuenta de servicio"
+  },
+  {
+   "id": "windows:C7.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C7.3 — Construir y depurar un servicio propio o un wrapper"
+  },
+  {
+   "id": "windows:C7.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C7.4 — Servicios de diagnóstico y telemetría (qué desactivar con criterio)"
+  },
+  {
+   "id": "windows:C8.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C8.1 — Flujo de instalación limpia profesional"
+  },
+  {
+   "id": "windows:C8.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C8.2 — Configuración de BIOS/UEFI relevante para soporte"
+  },
+  {
+   "id": "windows:C8.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C8.3 — Clonado y migración de HDD a SSD"
+  },
+  {
+   "id": "windows:C8.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C8.4 — Desactivar el \"Arranque rápido\" y sus efectos"
+  },
+  {
+   "id": "windows:C9.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C9.1 — Diagnóstico de replicación de AD"
+  },
+  {
+   "id": "windows:C9.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C9.2 — GPO: aplicar por OU, bloquear herencia y prioridad"
+  },
+  {
+   "id": "windows:C9.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C9.3 — Cuentas bloqueadas, Kerberos y tickets"
+  },
+  {
+   "id": "windows:C9.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C9.4 — Perfiles móviles y redirección de carpetas"
+  },
+  {
+   "id": "windows:C10.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C10.1 — Microsoft Defender: exclusiones, políticas y diagnóstico"
+  },
+  {
+   "id": "windows:C10.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C10.2 — Firewall de Windows con reglas avanzadas y PowerShell"
+  },
+  {
+   "id": "windows:C10.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C10.3 — AppLocker: reglas de aplicación"
+  },
+  {
+   "id": "windows:C10.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C10.4 — Windows Defender Application Control (WDAC / Code Integrity)"
+  },
+  {
+   "id": "windows:C10.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "C10.5 — Windows LAPS y administración de contraseñas locales"
+  },
+  {
+   "id": "windows:C10.6",
+   "fuente": "manuales/windows.md",
+   "titulo": "C10.6 — Protección Ransomware y control de carpetas"
+  },
+  {
+   "id": "windows:C10.7",
+   "fuente": "manuales/windows.md",
+   "titulo": "C10.7 — Responder a un incidente de seguridad (checklist)"
+  },
+  {
+   "id": "windows:C11.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C11.1 — Habilitar Hyper-V y diagnosticar fallos"
+  },
+  {
+   "id": "windows:C11.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C11.2 — WSL2: instalación, diagnóstico y red"
+  },
+  {
+   "id": "windows:C11.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C11.3 — Contenedores y Docker en Windows"
+  },
+  {
+   "id": "windows:C11.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C11.4 — Rendimiento de VMs y Host"
+  },
+  {
+   "id": "windows:C12.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C12.1 — Consultas avanzadas de eventos"
+  },
+  {
+   "id": "windows:C12.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C12.2 — Logs más útiles y sus IDs clave"
+  },
+  {
+   "id": "windows:C12.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C12.3 — Colectores de eventos y alertas"
+  },
+  {
+   "id": "windows:C12.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C12.4 — Diagnóstico de un problema \"sin errores en logs\""
+  },
+  {
+   "id": "windows:C13.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C13.1 — Manejo de errores, transcripciones y logging"
+  },
+  {
+   "id": "windows:C13.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C13.2 — Script remoto, despliegue y ejecución masiva"
+  },
+  {
+   "id": "windows:C13.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C13.3 — Monitoreo proactivo con PowerShell"
+  },
+  {
+   "id": "windows:C13.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C13.4 — Módulos útiles para soporte"
+  },
+  {
+   "id": "windows:C14.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C14.1 — Configurar y diagnosticar WinRM"
+  },
+  {
+   "id": "windows:C14.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C14.2 — SSH en Windows"
+  },
+  {
+   "id": "windows:C14.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C14.3 — Remote Desktop: diagnóstico de fallos"
+  },
+  {
+   "id": "windows:C14.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C14.4 — Sysinternals y herramientas de diagnóstico esenciales"
+  },
+  {
+   "id": "windows:C15.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C15.1 — Diagnóstico de perfiles dañados en dominio"
+  },
+  {
+   "id": "windows:C15.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C15.2 — FSLogix en entornos RDS/W365/AVD"
+  },
+  {
+   "id": "windows:C15.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C15.3 — Outlook: OST/PST corruptos, caché y reparación"
+  },
+  {
+   "id": "windows:C15.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C15.4 — OneDrive: sincronización detenida o bucles"
+  },
+  {
+   "id": "windows:C16.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C16.1 — Comparativa de sistemas de archivos"
+  },
+  {
+   "id": "windows:C16.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C16.2 — VHD/VHDX: crear, montar y compactar"
+  },
+  {
+   "id": "windows:C16.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C16.3 — Recuperación de datos y volumen dañado"
+  },
+  {
+   "id": "windows:C16.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C16.4 — Chkdsk en profundidad y estados de volumen"
+  },
+  {
+   "id": "windows:C16.5",
+   "fuente": "manuales/windows.md",
+   "titulo": "C16.5 — RAID, discos dinámicos y Storage Spaces"
+  },
+  {
+   "id": "windows:C17.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C17.1 — Configurar un cliente Windows para WSUS"
+  },
+  {
+   "id": "windows:C17.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C17.2 — Depurar el servidor WSUS"
+  },
+  {
+   "id": "windows:C17.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C17.3 — Windows Update for Business, Anillos y pausas"
+  },
+  {
+   "id": "windows:C17.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C17.4 — Reporte de cumplimiento de parches"
+  },
+  {
+   "id": "windows:C18.1",
+   "fuente": "manuales/windows.md",
+   "titulo": "C18.1 — Depurar una aplicación que falla (user-mode)"
+  },
+  {
+   "id": "windows:C18.2",
+   "fuente": "manuales/windows.md",
+   "titulo": "C18.2 — Compatibilidad: WOW64, redirigir y virtualización de registry/file system"
+  },
+  {
+   "id": "windows:C18.3",
+   "fuente": "manuales/windows.md",
+   "titulo": "C18.3 — Análisis de inestabilidad y errores 0xc0000005 a nivel de sistema"
+  },
+  {
+   "id": "windows:C18.4",
+   "fuente": "manuales/windows.md",
+   "titulo": "C18.4 — Automatizar la detección de regresiones tras cambios"
+  },
+  {
+   "id": "linux:L1.1",
+   "fuente": "manuales/linux.md",
+   "titulo": "L1.1 — El equipo se queda en pantalla negra o en el logo al arrancar"
+  },
+  {
+   "id": "linux:L1.2",
+   "fuente": "manuales/linux.md",
+   "titulo": "L1.2 — Olvidé mi contraseña de Linux"
+  },
+  {
+   "id": "linux:L1.3",
+   "fuente": "manuales/linux.md",
+   "titulo": "L1.3 — Inicio sesión y vuelve a la pantalla de login (bucle)"
+  },
+  {
+   "id": "linux:L2.1",
+   "fuente": "manuales/linux.md",
+   "titulo": "L2.1 — No tengo conexión a Internet en Linux"
+  },
+  {
+   "id": "linux:L2.2",
+   "fuente": "manuales/linux.md",
+   "titulo": "L2.2 — El Wi-Fi no aparece o no conecta en Linux"
+  },
+  {
+   "id": "linux:L2.3",
+   "fuente": "manuales/linux.md",
+   "titulo": "L2.3 — Hay conexión pero las páginas no cargan (DNS)"
+  },
+  {
+   "id": "linux:L2.4",
+   "fuente": "manuales/linux.md",
+   "titulo": "L2.4 — No puedo conectarme a la VPN desde Linux"
+  },
+  {
+   "id": "linux:L3.1",
+   "fuente": "manuales/linux.md",
+   "titulo": "L3.1 — La impresora no imprime en Linux"
+  },
+  {
+   "id": "linux:L4.1",
+   "fuente": "manuales/linux.md",
+   "titulo": "L4.1 — Error al actualizar con apt (\"Could not get lock\" o paquetes rotos)"
+  },
+  {
+   "id": "linux:L4.2",
+   "fuente": "manuales/linux.md",
+   "titulo": "L4.2 — Cómo instalar un programa en Linux"
+  },
+  {
+   "id": "linux:L4.3",
+   "fuente": "manuales/linux.md",
+   "titulo": "L4.3 — Un programa no responde o se cerró solo en Linux"
+  },
+  {
+   "id": "linux:L5.1",
+   "fuente": "manuales/linux.md",
+   "titulo": "L5.1 — El disco está lleno en Linux"
+  },
+  {
+   "id": "linux:L5.2",
+   "fuente": "manuales/linux.md",
+   "titulo": "L5.2 — El equipo con Linux está lento"
+  },
+  {
+   "id": "linux:L6.1",
+   "fuente": "manuales/linux.md",
+   "titulo": "L6.1 — No hay sonido en Linux"
+  },
+  {
+   "id": "linux:L6.2",
+   "fuente": "manuales/linux.md",
+   "titulo": "L6.2 — La pantalla o el segundo monitor no se detecta (controlador de vídeo)"
+  },
+  {
+   "id": "linux:L6.3",
+   "fuente": "manuales/linux.md",
+   "titulo": "L6.3 — El micrófono o la cámara no funcionan en videollamadas (Linux)"
+  },
+  {
+   "id": "linux:L6.4",
+   "fuente": "manuales/linux.md",
+   "titulo": "L6.4 — Bluetooth no conecta en Linux"
+  },
+  {
+   "id": "linux:L7.1",
+   "fuente": "manuales/linux.md",
+   "titulo": "L7.1 — \"Permiso denegado\" al abrir o guardar un archivo en Linux"
+  },
+  {
+   "id": "linux:L7.2",
+   "fuente": "manuales/linux.md",
+   "titulo": "L7.2 — Recuperar un archivo borrado en Linux"
+  },
+  {
+   "id": "linux:L7.3",
+   "fuente": "manuales/linux.md",
+   "titulo": "L7.3 — Cómo hacer una copia de seguridad en Linux"
+  },
+  {
+   "id": "linux:L8.1",
+   "fuente": "manuales/linux.md",
+   "titulo": "L8.1 — Sospecho que mi equipo Linux está comprometido"
+  },
+  {
+   "id": "mac:M1.1",
+   "fuente": "manuales/mac.md",
+   "titulo": "M1.1 — El Mac no enciende o se queda en pantalla negra"
+  },
+  {
+   "id": "mac:M1.2",
+   "fuente": "manuales/mac.md",
+   "titulo": "M1.2 — Olvidé la contraseña de mi Mac"
+  },
+  {
+   "id": "mac:M1.3",
+   "fuente": "manuales/mac.md",
+   "titulo": "M1.3 — Cómo entrar al modo de recuperación o modo seguro en Mac"
+  },
+  {
+   "id": "mac:M2.1",
+   "fuente": "manuales/mac.md",
+   "titulo": "M2.1 — El Mac está lento o la rueda de colores gira mucho"
+  },
+  {
+   "id": "mac:M2.2",
+   "fuente": "manuales/mac.md",
+   "titulo": "M2.2 — Una aplicación no responde en Mac"
+  },
+  {
+   "id": "mac:M3.1",
+   "fuente": "manuales/mac.md",
+   "titulo": "M3.1 — El Mac no tiene Internet o el Wi-Fi no conecta"
+  },
+  {
+   "id": "mac:M3.2",
+   "fuente": "manuales/mac.md",
+   "titulo": "M3.2 — La VPN no conecta en Mac"
+  },
+  {
+   "id": "mac:M4.1",
+   "fuente": "manuales/mac.md",
+   "titulo": "M4.1 — El disco del Mac está lleno"
+  },
+  {
+   "id": "mac:M4.2",
+   "fuente": "manuales/mac.md",
+   "titulo": "M4.2 — Recuperar un archivo borrado en Mac"
+  },
+  {
+   "id": "mac:M4.3",
+   "fuente": "manuales/mac.md",
+   "titulo": "M4.3 — Cómo configurar Time Machine (respaldo)"
+  },
+  {
+   "id": "mac:M4.4",
+   "fuente": "manuales/mac.md",
+   "titulo": "M4.4 — No puedo abrir una app: \"no se puede abrir porque es de un desarrollador no identificado\""
+  },
+  {
+   "id": "mac:M5.1",
+   "fuente": "manuales/mac.md",
+   "titulo": "M5.1 — La impresora no imprime desde el Mac"
+  },
+  {
+   "id": "mac:M5.2",
+   "fuente": "manuales/mac.md",
+   "titulo": "M5.2 — No hay sonido o el micrófono no funciona en el Mac"
+  },
+  {
+   "id": "mac:M5.3",
+   "fuente": "manuales/mac.md",
+   "titulo": "M5.3 — El monitor externo no se detecta en el Mac"
+  },
+  {
+   "id": "mac:M6.1",
+   "fuente": "manuales/mac.md",
+   "titulo": "M6.1 — El llavero (Keychain) pide la contraseña a cada rato"
+  },
+  {
+   "id": "mac:M6.2",
+   "fuente": "manuales/mac.md",
+   "titulo": "M6.2 — Sospecho de un virus o phishing en el Mac"
+  }
+ ]
+}
