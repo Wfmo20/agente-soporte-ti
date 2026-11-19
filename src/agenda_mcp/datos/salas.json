@@ -1,0 +1,15 @@
+{
+  "nota": "Datos de PRUEBA que imitan la agenda de salas de la sede. No es la agenda real.",
+  "horario": {"apertura": "08:00", "cierre": "21:00", "dias": "lunes a sábado"},
+  "reglas": {
+    "duracion_minima_min": 30,
+    "duracion_maxima_min": 240,
+    "reservas_futuras_max_por_usuario": 3,
+    "anticipacion_max_dias": 30
+  },
+  "salas": [
+    {"id": "R1", "nombre": "Sala R1", "capacidad": 12, "equipamiento": ["pantalla 65\"", "cámara y micrófono Zoom Rooms", "HDMI"]},
+    {"id": "R2", "nombre": "Sala R2", "capacidad": 8, "equipamiento": ["pantalla 55\"", "HDMI", "pizarra"]},
+    {"id": "R3", "nombre": "Sala R3", "capacidad": 20, "equipamiento": ["proyector", "pizarra digital Kaptivo", "audio de sala", "HDMI"]}
+  ]
+}

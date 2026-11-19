@@ -1,0 +1,6 @@
+{
+  "version": "1",
+  "name": "Mesa de ayuda TI",
+  "type": "collection",
+  "ignore": ["node_modules", ".git"]
+}

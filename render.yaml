@@ -1,0 +1,67 @@
+# Blueprint de Render: dos servicios web (agente principal + agente evaluador A2A).
+# Render → New → Blueprint → elegir este repositorio. Los valores marcados sync:false se pegan a mano.
+services:
+  - type: web
+    name: agente-soporte-ti
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: MODELO
+        value: gemini-3.5-flash-lite
+      - key: MODELO_RESPALDO
+        value: gemini-3.1-flash-lite
+      - key: API_KEY
+        generateValue: true          # clave de /chat: copiarla desde Environment para probar
+      - key: EVALUADOR_URL
+        value: https://evaluador-soporte-ti.onrender.com
+      - key: EVALUADOR_API_KEY
+        fromService:
+          type: web
+          name: evaluador-soporte-ti
+          envVarKey: EVALUADOR_API_KEY
+      - key: A2A_TIMEOUT
+        value: "75"
+      - key: DATABASE_URL
+        sync: false                  # Internal Database URL del Postgres
+      - key: DB_SCHEMA
+        value: soporte_ti
+      - key: PUBLIC_URL
+        value: https://agente-soporte-ti.onrender.com
+      - key: TELEGRAM_TOKEN
+        sync: false
+      - key: TELEGRAM_SECRET
+        generateValue: true
+      - key: TELEGRAM_ALLOWED_IDS
+        sync: false
+
+  - type: web
+    name: evaluador-soporte-ti
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api.evaluador_app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: MODELO
+        value: gemini-3.5-flash-lite
+      - key: MODELO_RESPALDO
+        value: gemini-3.1-flash-lite
+      - key: EVALUADOR_API_KEY
+        generateValue: true
+      - key: PUBLIC_URL
+        value: https://evaluador-soporte-ti.onrender.com
+      - key: N8N_A2A_URL
+        sync: false                  # Production URL del webhook POST del flujo n8n
+      - key: N8N_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: DB_SCHEMA
+        value: soporte_ti
