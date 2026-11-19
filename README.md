@@ -104,7 +104,8 @@ El índice del RAG ya viene en el repositorio; si cambia un manual: `python scri
 |---|---|---|
 | Agente principal | https://agente-soporte-ti.onrender.com (docs en `/docs`) | cabecera `X-API-Key` (se entrega a los profesores por correo) |
 | Agente evaluador | https://evaluador-soporte-ti.onrender.com/.well-known/agent-card.json | `X-API-Key` propia en `/a2a` y `/tareas` |
-| Bot de Telegram (n8n, con voz) | _(completar @usuario del bot)_ | lista de chat_id autorizados |
+| Bot de Telegram (n8n, con voz) | [@soporte_ti_nlc_bot](https://t.me/soporte_ti_nlc_bot) | lista de chat_id autorizados (pedir acceso al grupo) |
+| Notificador n8n (A2A) | https://wfmo20.app.n8n.cloud/webhook/notificador-tecnico/agent-card | `X-API-Key` en el `POST` (sin ella → 403) |
 
 Render gratis duerme los servicios: la primera solicitud puede tardar ~1 minuto. Abrir antes `/health` de ambos.
 
@@ -129,12 +130,13 @@ Variables en `.env.example` (sin valores secretos), con su función. Resumen:
 | Variable | Servicio | Función |
 |---|---|---|
 | `GOOGLE_API_KEY`, `MODELO`, `MODELO_RESPALDO` | ambos | Gemini: modelo principal y de respaldo |
+| `GOOGLE_GENAI_USE_VERTEXAI` | ambos | `true` si la clave es de Vertex AI en modo express (Agent Platform API), como la del despliegue; vacío si es de AI Studio |
 | `API_KEY` | principal | clave de `/chat` y `/ejecuciones` |
 | `EVALUADOR_URL`, `EVALUADOR_API_KEY`, `A2A_TIMEOUT` | principal (y la clave en el evaluador) | delegación A2A |
 | `N8N_A2A_URL`, `N8N_API_KEY`, `N8N_TIMEOUT` | evaluador | A2A con el notificador de n8n |
 | `DATABASE_URL`, `DB_SCHEMA` | ambos | Postgres (memoria, reservas, registro, derivaciones) en el esquema indicado |
 | `PUBLIC_URL` | ambos | URL pública (agent card, scripts) |
-| `TELEGRAM_TOKEN`, `TELEGRAM_SECRET`, `TELEGRAM_ALLOWED_IDS` | principal | webhook directo de Telegram (opcional, solo texto) |
+| `TELEGRAM_TOKEN`, `TELEGRAM_SECRET`, `TELEGRAM_ALLOWED_IDS` | principal | webhook directo de Telegram (opcional, solo texto). En el despliegue el bot usa n8n: un bot admite un solo webhook |
 
 ## Datos de ejemplo
 
@@ -145,6 +147,16 @@ Variables en `.env.example` (sin valores secretos), con su función. Resumen:
 - Ficha de la mesa de ayuda: `src/soporte/datos/sede.md`. Todo es de prueba: no se usa la agenda real.
 
 ## Evidencias
+
+Resultados con el servicio desplegado (19-11-2026):
+
+| Qué | Resultado | Archivo |
+|---|---|---|
+| Pruebas de la base contra Render | 2 recorridos, ReAct, A2A, 401 sin clave, bloqueo de reserva ajena, 4 fallos controlados | `evidencias/base_20261119_170602.md` |
+| Evaluación v1.0 (15 casos) | **15/15** (umbral 85 %) | `evals/resultados/v1.0_20261119_162201.json` |
+| n8n A2A de punta a punta | café en el notebook → evaluador `requiere_humano` → n8n avisa al técnico → ticket `TK-20261119-0066` en la respuesta | n8n **Executions** + `GET /ejecuciones/{id}` |
+| Telegram con voz | texto y nota de voz por n8n → `/chat` en Render | n8n **Executions** |
+
 
 - `python scripts/evidencias.py` ejecuta las pruebas de la base contra el servicio y escribe `evidencias/base_<fecha>.md`
   (entrada, ejecución observada y resultado de cada una).

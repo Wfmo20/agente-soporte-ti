@@ -29,6 +29,9 @@ Telegram Trigger ─► Autorizar y clasificar ─► Según el tipo ─┬─ t
    | Transcribir con Gemini | **Header Auth** | Name `x-goog-api-key` · Value: `GOOGLE_API_KEY` (clave Vertex AI express: endpoint `aiplatform.googleapis.com`) |
    | Llamar al agente (/chat) | **Header Auth** | Name `X-API-Key` · Value: `API_KEY` del servicio principal |
 
+   - Usa la **misma** credencial *Telegram API* (la del bot nuevo) en **todos** los nodos de Telegram: si un nodo
+     queda con la de otro bot, Telegram responde `chat not found`.
+   - Las dos *Header Auth* son **credenciales distintas** (`x-goog-api-key` y `X-API-Key`): no reutilizar la misma.
 4. **Autorizados:** nodo **Autorizar y clasificar** → reemplaza `PEGA_AQUI_TU_CHAT_ID` (varios: `['111', '222']`).
    Si no sabes tu chat_id, escríbele al bot: te responde "Tu chat_id es …".
 5. Revisa la URL del nodo **Llamar al agente (/chat)** (la de Render) → **Save** → **Active**.
