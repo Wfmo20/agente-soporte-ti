@@ -26,7 +26,7 @@ Telegram Trigger ─► Autorizar y clasificar ─► Según el tipo ─┬─ t
    | Nodo(s) | Tipo | Valor |
    |---|---|---|
    | Telegram Trigger, Descargar audio, Responder… | **Telegram API** | token del bot |
-   | Transcribir con Gemini | **Header Auth** | Name `x-goog-api-key` · Value: `GOOGLE_API_KEY` |
+   | Transcribir con Gemini | **Header Auth** | Name `x-goog-api-key` · Value: `GOOGLE_API_KEY` (clave Vertex AI express: endpoint `aiplatform.googleapis.com`) |
    | Llamar al agente (/chat) | **Header Auth** | Name `X-API-Key` · Value: `API_KEY` del servicio principal |
 
 4. **Autorizados:** nodo **Autorizar y clasificar** → reemplaza `PEGA_AQUI_TU_CHAT_ID` (varios: `['111', '222']`).

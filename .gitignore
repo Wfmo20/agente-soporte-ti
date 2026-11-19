@@ -19,3 +19,6 @@ data/
 
 # Datos locales de la agenda (modo sin Postgres)
 .datos_locales/
+
+# Flujos n8n con datos personales (chat_id, URL de la cuenta)
+n8n/listos/
