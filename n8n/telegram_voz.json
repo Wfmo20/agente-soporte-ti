@@ -20,6 +20,24 @@
     },
     {
       "parameters": {
+        "url": "https://evaluador-soporte-ti.onrender.com/health",
+        "options": {
+          "timeout": 2000
+        }
+      },
+      "id": "5b0d7a52-8f1e-4c63-9a57-2d6e0c4f7a11",
+      "name": "Despertar evaluador",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        80
+      ],
+      "onError": "continueRegularOutput",
+      "notes": "Render gratis duerme el evaluador y las llamadas del agente principal (también en Render) recibían 502 sin despertarlo: este GET externo lo despierta en paralelo."
+    },
+    {
+      "parameters": {
         "jsCode": "// Chats que pueden usar el bot (funcionarios autorizados). Separar con coma.\nconst AUTORIZADOS = ['PEGA_AQUI_TU_CHAT_ID'];\n\nconst mensaje = $json.message || {};\nconst chat_id = String((mensaje.chat || {}).id || '');\nlet tipo = 'otro';                       // stickers, fotos, etc.: se ignoran\nif (!AUTORIZADOS.includes(chat_id)) tipo = 'no_autorizado';\nelse if (mensaje.voice || mensaje.audio) tipo = 'voz';\nelse if (mensaje.text) tipo = 'texto';\n\nconst audio = mensaje.voice || mensaje.audio || {};\nreturn {\n  chat_id,\n  tipo,\n  texto: mensaje.text === '/start' ? 'hola' : (mensaje.text || ''),\n  file_id: audio.file_id || '',\n  duracion: audio.duration || 0,\n};",
         "mode": "runOnceForEachItem"
       },
@@ -293,6 +311,11 @@
     "Telegram Trigger": {
       "main": [
         [
+          {
+            "node": "Despertar evaluador",
+            "type": "main",
+            "index": 0
+          },
           {
             "node": "Autorizar y clasificar",
             "type": "main",

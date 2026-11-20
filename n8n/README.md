@@ -10,7 +10,8 @@ Dos flujos para importar en n8n (nube). Cada uno usa credenciales de n8n (cifrad
 ## 1. Telegram con voz → /chat
 
 ```
-Telegram Trigger ─► Autorizar y clasificar ─► Según el tipo ─┬─ texto ─► Texto escrito ──────────────────────────┐
+Telegram Trigger ─┬─► Despertar evaluador (GET /health, 2 s, ignora errores)
+                 └─► Autorizar y clasificar ─► Según el tipo ─┬─ texto ─► Texto escrito ──────────────────────────┐
                                                              ├─ voz ───► Descargar audio ─► Audio a base64 ─►     │
                                                              │           Transcribir con Gemini ─► Texto de la voz ┤
                                                              └─ no_autorizado ─► Responder no autorizado          │
@@ -34,6 +35,9 @@ Telegram Trigger ─► Autorizar y clasificar ─► Según el tipo ─┬─ t
    - Las dos *Header Auth* son **credenciales distintas** (`x-goog-api-key` y `X-API-Key`): no reutilizar la misma.
 4. **Autorizados:** nodo **Autorizar y clasificar** → reemplaza `PEGA_AQUI_TU_CHAT_ID` (varios: `['111', '222']`).
    Si no sabes tu chat_id, escríbele al bot: te responde "Tu chat_id es …".
+   El nodo **Despertar evaluador** existe porque Render gratis duerme los servicios: las llamadas A2A del agente
+   principal (también en Render) recibían 502 sin despertar al evaluador; este GET externo lo despierta mientras
+   el agente procesa el mensaje.
 5. Revisa la URL del nodo **Llamar al agente (/chat)** (la de Render) → **Save** → **Active**.
 
 ## 2. Notificador de técnicos (agente A2A)
