@@ -89,3 +89,17 @@ def test_cliente_a2a_rechaza_tarea_fallida(monkeypatch):
     monkeypatch.setattr(a2a.httpx, "post", lambda *a, **k: respuesta)
     with pytest.raises(a2a.ErrorA2A, match="failed"):
         a2a.enviar("http://x/a2a", "hola")
+
+
+def test_cliente_a2a_reintenta_mientras_el_especialista_despierta(monkeypatch):
+    ok = httpx.Response(200, json={"jsonrpc": "2.0", "id": "1", "result": {"status": {"state": "completed"}}})
+    respuestas = [httpx.Response(502), httpx.Response(503), ok]
+    monkeypatch.setattr(a2a.httpx, "post", lambda *a, **k: respuestas.pop(0))
+    monkeypatch.setattr(a2a.time, "sleep", lambda s: None)
+    assert a2a.enviar("http://x/a2a", "hola", espera_despertar=60)["status"]["state"] == "completed"
+
+
+def test_cliente_a2a_sin_espera_no_reintenta_502(monkeypatch):
+    monkeypatch.setattr(a2a.httpx, "post", lambda *a, **k: httpx.Response(502))
+    with pytest.raises(a2a.ErrorA2A, match="HTTP 502"):
+        a2a.enviar("http://x/a2a", "hola")

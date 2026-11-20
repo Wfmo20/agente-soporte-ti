@@ -6,6 +6,7 @@
 
 Aquí están el cliente (lo usa quien delega) y las piezas para armar las respuestas del servidor.
 """
+import time
 import uuid
 from datetime import datetime, timezone
 
@@ -28,18 +29,32 @@ def mensaje(texto: str, datos: dict | None = None, context_id: str | None = None
             "kind": "message", "parts": partes}
 
 
+# Render gratis responde 502/503/504 mientras el servicio dormido despierta: esos códigos se reintentan.
+DESPERTANDO = {502, 503, 504}
+
+
 def enviar(url: str, texto: str, datos: dict | None = None, *, api_key: str = "", timeout: float = 60,
-           context_id: str | None = None) -> dict:
-    """Envía un encargo (message/send) y devuelve la Task. Sin reintentos: quien llama decide el respaldo."""
+           context_id: str | None = None, espera_despertar: float = 0) -> dict:
+    """Envía un encargo (message/send) y devuelve la Task. Solo reintenta mientras el especialista despierta
+    (502/503/504 o sin conexión, hasta `espera_despertar` segundos); el resto lo decide quien llama."""
     cuerpo = {"jsonrpc": "2.0", "id": uuid.uuid4().hex, "method": "message/send",
               "params": {"message": mensaje(texto, datos, context_id)}}
     cabeceras = {"X-API-Key": api_key} if api_key else {}
-    try:
-        r = httpx.post(url, json=cuerpo, headers=cabeceras, timeout=timeout)
-    except httpx.TimeoutException as e:
-        raise ErrorA2A(f"timeout: el especialista no respondió en {timeout:g} s") from e
-    except httpx.HTTPError as e:
-        raise ErrorA2A(f"no se pudo conectar ({type(e).__name__})") from e
+    limite = time.monotonic() + espera_despertar
+    while True:
+        try:
+            r = httpx.post(url, json=cuerpo, headers=cabeceras, timeout=timeout)
+        except httpx.TimeoutException as e:
+            raise ErrorA2A(f"timeout: el especialista no respondió en {timeout:g} s") from e
+        except httpx.HTTPError as e:
+            if time.monotonic() < limite:
+                time.sleep(5)
+                continue
+            raise ErrorA2A(f"no se pudo conectar ({type(e).__name__})") from e
+        if r.status_code in DESPERTANDO and time.monotonic() < limite:
+            time.sleep(5)
+            continue
+        break
     if r.status_code != 200:
         raise ErrorA2A(f"HTTP {r.status_code}")
     try:

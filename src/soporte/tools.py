@@ -25,6 +25,7 @@ from src.soporte import rag
 log = logging.getLogger("uvicorn.error")
 RAIZ = Path(__file__).resolve().parents[2]
 TIMEOUT_A2A = float(os.environ.get("A2A_TIMEOUT", "75"))  # Render gratis tarda ~50 s en despertar
+ESPERA_DESPERTAR = float(os.environ.get("A2A_ESPERA_DESPERTAR", "60"))  # reintentos si responde 502/503/504
 TIMEOUT_MCP = 25
 SEDE = (Path(__file__).resolve().parent / "datos" / "sede.md").read_text(encoding="utf-8")
 
@@ -60,11 +61,12 @@ def derivar_a_humano(resumen: str, sistema: str, pasos_intentados: str, runtime:
     if conf.get("simular_falla") == "n8n":
         encargo["simular_falla"] = "n8n"  # el evaluador provoca la falla de su llamada a n8n
     # Falla provocada para la demostración de resiliencia: el plazo es tan corto que la llamada real expira.
-    timeout = 0.001 if conf.get("simular_falla") == "evaluador" else TIMEOUT_A2A
+    simulada = conf.get("simular_falla") == "evaluador"
+    timeout = 0.001 if simulada else TIMEOUT_A2A
     try:
         tarea = a2a.enviar(f"{url}/a2a", f"Evalúa si este caso de soporte requiere un técnico humano: {resumen}",
                            encargo, api_key=os.environ.get("EVALUADOR_API_KEY", ""), timeout=timeout,
-                           context_id=conf.get("thread_id"))
+                           context_id=conf.get("thread_id"), espera_despertar=0 if simulada else ESPERA_DESPERTAR)
     except a2a.ErrorA2A as e:
         log.warning("A2A evaluador falló: %s", e)
         return {"error": f"El agente evaluador no respondió ({e}). El caso NO quedó derivado y no hay ticket.",

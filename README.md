@@ -9,12 +9,12 @@ universitaria** por Telegram (texto y **notas de voz**, vía n8n) o por API:
   debe intervenir una persona y con qué prioridad, y le encarga a un **flujo n8n** (otro agente A2A) avisar al
   técnico por Telegram y devolver el ticket.
 
-## Integrantes
+## Integrantes · Grupo 7
 
 | Nombre | Aporte |
 |---|---|
+| Rolando Bergman | _(completar)_ |
 | Wil Martínez | _(completar)_ |
-| _(completar)_ | _(completar)_ |
 
 ## Arquitectura
 
@@ -132,7 +132,7 @@ Variables en `.env.example` (sin valores secretos), con su función. Resumen:
 | `GOOGLE_API_KEY`, `MODELO`, `MODELO_RESPALDO` | ambos | Gemini: modelo principal y de respaldo |
 | `GOOGLE_GENAI_USE_VERTEXAI` | ambos | `true` si la clave es de Vertex AI en modo express (Agent Platform API), como la del despliegue; vacío si es de AI Studio |
 | `API_KEY` | principal | clave de `/chat` y `/ejecuciones` |
-| `EVALUADOR_URL`, `EVALUADOR_API_KEY`, `A2A_TIMEOUT` | principal (y la clave en el evaluador) | delegación A2A |
+| `EVALUADOR_URL`, `EVALUADOR_API_KEY`, `A2A_TIMEOUT`, `A2A_ESPERA_DESPERTAR` | principal (y la clave en el evaluador) | delegación A2A |
 | `N8N_A2A_URL`, `N8N_API_KEY`, `N8N_TIMEOUT` | evaluador | A2A con el notificador de n8n |
 | `DATABASE_URL`, `DB_SCHEMA` | ambos | Postgres (memoria, reservas, registro, derivaciones) en el esquema indicado |
 | `PUBLIC_URL` | ambos | URL pública (agent card, scripts) |
