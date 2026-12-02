@@ -86,7 +86,8 @@
         "chatId": "={{ $json.tecnico }}",
         "text": "={{ $json.aviso }}",
         "additionalFields": {
-          "appendAttribution": false
+          "appendAttribution": false,
+          "parse_mode": "HTML"
         }
       },
       "onError": "continueErrorOutput",

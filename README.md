@@ -13,7 +13,7 @@ universitaria** por Telegram (texto y **notas de voz**, vía n8n) o por API:
 
 | Nombre | Aporte |
 |---|---|
-| Rolando Bergman | _(completar)_ |
+| Rolando Bergmann | _(completar)_ |
 | Wil Martínez | _(completar)_ |
 
 ## Arquitectura
@@ -148,13 +148,13 @@ Variables en `.env.example` (sin valores secretos), con su función. Resumen:
 
 ## Evidencias
 
-Resultados con el servicio desplegado (19-11-2026):
+Resultados con el servicio desplegado (02-12-2026):
 
 | Qué | Resultado | Archivo |
 |---|---|---|
-| Pruebas de la base contra Render | 2 recorridos, ReAct, A2A, 401 sin clave, bloqueo de reserva ajena, 4 fallos controlados | `evidencias/base_20261119_170602.md` |
-| Evaluación v1.0 (15 casos) | **15/15** (umbral 85 %) | `evals/resultados/v1.0_20261119_162201.json` |
-| n8n A2A de punta a punta | café en el notebook → evaluador `requiere_humano` → n8n avisa al técnico → ticket `TK-20261119-0066` en la respuesta | n8n **Executions** + `GET /ejecuciones/{id}` |
+| Pruebas de la base contra Render | 2 recorridos, ReAct, A2A, 401 sin clave, bloqueo de reserva ajena, 4 fallos controlados | `evidencias/base_20261202_000217.md` |
+| Evaluación v1.0 (15 casos) | **15/15** (umbral 85 %) | `evals/resultados/v1.0_20261202_000449.json` |
+| n8n A2A de punta a punta | café en el notebook → evaluador `requiere_humano` → n8n avisa al técnico → ticket `TK-20261202-0125` en la respuesta (evidencia sección 3) | n8n **Executions** + `GET /ejecuciones/EJ-2ae0cbe3a8` |
 | Telegram con voz | texto y nota de voz por n8n → `/chat` en Render | n8n **Executions** |
 
 
